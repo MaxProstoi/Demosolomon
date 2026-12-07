@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Соломонюк та Партнери</title>
+  <link rel="icon" href="../assets/logo.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap&subset=cyrillic,latin">
+  <link rel="stylesheet" href="../shared/base.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="b" id="top">
+  <a class="skip-link" href="#main" data-i18n="ui.skip"></a>
+
+  <header class="masthead">
+    <a class="brand" href="#top">
+      <span class="brand__plate"><img src="../assets/logo.webp" width="395" height="542" data-i18n-attr="alt:firm.logoAlt" alt=""></span>
+      <span class="brand__name" data-i18n="firm.name"></span>
+    </a>
+    <div class="lang" role="group" data-i18n-attr="aria-label:ui.langLabel">
+      <button type="button" data-lang="uk">УКР</button>
+      <button type="button" data-lang="ru">РУ</button>
+    </div>
+    <button class="burger" type="button" data-burger aria-expanded="false" aria-controls="menu" data-i18n-attr="aria-label:ui.menu"><span></span><span></span><span></span></button>
+    <div class="menu" id="menu" data-menu>
+      <nav class="menu__nav" data-i18n-attr="aria-label:ui.mainNav">
+        <ul>
+          <li><a href="#practices" data-i18n="nav.practices"></a></li>
+          <li><a href="#advantages" data-i18n="nav.advantages"></a></li>
+          <li><a href="#team" data-i18n="nav.team"></a></li>
+          <li><a href="#about" data-i18n="nav.about"></a></li>
+          <li><a href="#blog" data-i18n="nav.blog"></a></li>
+          <li><a href="#contacts" data-i18n="nav.contacts"></a></li>
+        </ul>
+      </nav>
+      <div class="menu__phones">
+        <a class="tap" data-i18n="contacts.phone1" data-i18n-attr="href:contacts.phone1Href"></a>
+        <a class="tap" data-i18n="contacts.phone2" data-i18n-attr="href:contacts.phone2Href"></a>
+      </div>
+      <div class="menu__buttons">
+        <a class="btn btn--ghost" data-i18n="ui.call" data-i18n-attr="href:contacts.phone1Href"></a>
+        <a class="btn" href="#form" data-i18n="ui.orderCall"></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="cover" aria-labelledby="hero-title">
+      <div class="cover__text">
+        <p class="kicker" data-i18n="firm.kind"></p>
+        <h1 id="hero-title">
+          <span data-i18n="hero.titleStart"></span>
+          <em data-i18n="hero.titleAccent"></em>
+          <span data-i18n="hero.titleEnd"></span>
+        </h1>
+        <p class="cover__sub" data-i18n="hero.subtitle"></p>
+        <div class="actions">
+          <a class="btn" href="#form" data-i18n="ui.apply"></a>
+          <a class="btn btn--ghost" data-i18n="ui.call" data-i18n-attr="href:contacts.phone1Href"></a>
+        </div>
+      </div>
+      <figure class="cover__panel">
+        <img src="../assets/team/solomoniuk.webp" width="768" height="1152" fetchpriority="high" data-i18n-attr="alt:hero.portraitAlt" alt="">
+        <figcaption data-i18n="hero.portraitAlt"></figcaption>
+      </figure>
+    </section>
+
+    <section class="chapter figures" id="about" aria-labelledby="about-title">
+      <header class="chapter__head">
+        <span class="chapter__num">01</span>
+        <h2 id="about-title" data-i18n="about.title"></h2>
+      </header>
+      <div class="chapter__body">
+        <p class="standfirst" data-i18n="about.text"></p>
+        <ul class="figures__row" data-list="stats">
+          <template>
+            <li>
+              <strong data-f="value"></strong>
+              <span data-f="label"></span>
+              <small class="sample-note" data-if="sample" data-i18n="ui.sampleNote"></small>
+            </li>
+          </template>
+        </ul>
+      </div>
+    </section>
+
+    <section class="chapter" id="practices" aria-labelledby="practices-title">
+      <header class="chapter__head">
+        <span class="chapter__num">02</span>
+        <h2 id="practices-title" data-i18n="practices.title"></h2>
+        <p data-i18n="practices.lead"></p>
+      </header>
+      <div class="chapter__body" data-reveal>
+        <div class="switcher" role="tablist" aria-labelledby="practices-title">
+          <button type="button" role="tab" id="tab-ind" aria-controls="panel-ind" aria-selected="true" data-i18n="practices.individualsTab"></button>
+          <button type="button" role="tab" id="tab-biz" aria-controls="panel-biz" aria-selected="false" tabindex="-1" data-i18n="practices.businessTab"></button>
+        </div>
+        <div role="tabpanel" id="panel-ind" aria-labelledby="tab-ind">
+          <ul class="index-list" data-list="practices.individuals">
+            <template>
+              <li>
+                <span class="index-list__num" data-num="pad"></span>
+                <h3 data-f="title"></h3>
+                <div>
+                  <p data-f="text"></p>
+                  <ul class="see-also" data-sublist="tags" data-if="tags"><template><li data-f="."></li></template></ul>
+                </div>
+              </li>
+            </template>
+          </ul>
+        </div>
+        <div role="tabpanel" id="panel-biz" aria-labelledby="tab-biz" hidden>
+          <p class="sample-note panel-note" data-i18n="practices.businessNote"></p>
+          <ul class="index-list" data-list="practices.business">
+            <template>
+              <li>
+                <span class="index-list__num" data-num="pad"></span>
+                <h3 data-f="title"></h3>
+                <div>
+                  <p data-f="text"></p>
+                  <ul class="see-also" data-sublist="tags" data-if="tags"><template><li data-f="."></li></template></ul>
+                </div>
+              </li>
+            </template>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter" id="advantages" aria-labelledby="adv-title">
+      <header class="chapter__head">
+        <span class="chapter__num">03</span>
+        <h2 id="adv-title" data-i18n="advantages.title"></h2>
+      </header>
+      <div class="chapter__body" data-reveal>
+        <ol class="virtues" data-list="advantages.items">
+          <template><li><span data-num="roman"></span><p data-f="."></p></li></template>
+        </ol>
+      </div>
+    </section>
+
+    <section class="chapter chapter--green" id="process" aria-labelledby="proc-title">
+      <header class="chapter__head">
+        <span class="chapter__num">04</span>
+        <h2 id="proc-title" data-i18n="process.title"></h2>
+      </header>
+      <div class="chapter__body" data-reveal>
+        <ol class="ledger" data-list="process.steps">
+          <template><li><span data-num="plain"></span><h3 data-f="title"></h3><p data-f="text"></p></li></template>
+        </ol>
+      </div>
+    </section>
+
+    <section class="chapter chapter--wide" id="team" aria-labelledby="team-title">
+      <header class="chapter__head">
+        <span class="chapter__num">05</span>
+        <h2 id="team-title" data-i18n="team.title"></h2>
+      </header>
+      <div class="chapter__body" data-reveal>
+        <ul class="portraits" data-list="team.members">
+          <template>
+            <li>
+              <figure>
+                <img width="720" height="900" loading="lazy" data-f-attr="src:photo;alt:name">
+                <figcaption>
+                  <h3 data-f="name"></h3>
+                  <p class="portraits__role" data-f="role"></p>
+                  <p data-if="areas"><b data-i18n="team.areasLabel"></b> <span data-f="areas"></span></p>
+                  <p><b data-i18n="team.educationLabel"></b> <span data-f="education"></span></p>
+                  <a class="tap" data-f="email" data-f-attr="href:emailHref"></a>
+                </figcaption>
+              </figure>
+            </li>
+          </template>
+        </ul>
+      </div>
+    </section>
+
+    <section class="chapter" id="reviews" aria-labelledby="rev-title">
+      <header class="chapter__head">
+        <span class="chapter__num">06</span>
+        <h2 id="rev-title" data-i18n="reviews.title"></h2>
+        <p class="sample-note" data-i18n="reviews.note"></p>
+      </header>
+      <div class="chapter__body" data-reveal>
+        <ul class="pullquotes" data-list="reviews.items">
+          <template><li><figure><blockquote data-f="text"></blockquote><figcaption data-f="author"></figcaption></figure></li></template>
+        </ul>
+      </div>
+    </section>
+
+    <section class="chapter" id="faq" aria-labelledby="faq-title">
+      <header class="chapter__head">
+        <span class="chapter__num">07</span>
+        <h2 id="faq-title" data-i18n="faq.title"></h2>
+      </header>
+      <div class="chapter__body" data-reveal>
+        <div class="questions" data-list="faq.items">
+          <template><details><summary><span data-num="pad"></span><span data-f="q"></span></summary><p data-f="a"></p></details></template>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter chapter--letter" id="form" aria-labelledby="form-title">
+      <header class="chapter__head">
+        <span class="chapter__num">08</span>
+        <h2 id="form-title" data-i18n="form.title"></h2>
+      </header>
+      <div class="chapter__body" data-reveal>
+        <form class="letter" data-form novalidate>
+          <div class="field">
+            <label for="f-name" data-i18n="form.name"></label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-error">
+            <p class="error" id="f-name-error"></p>
+          </div>
+          <div class="field">
+            <label for="f-phone" data-i18n="form.phone"></label>
+            <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="f-phone-error" data-i18n-attr="placeholder:form.phonePlaceholder">
+            <p class="error" id="f-phone-error"></p>
+          </div>
+          <div class="field letter__full">
+            <label for="f-message" data-i18n="form.message"></label>
+            <textarea id="f-message" name="message"></textarea>
+          </div>
+          <div class="letter__full">
+            <label class="consent" for="f-consent">
+              <input id="f-consent" name="consent" type="checkbox" required aria-describedby="f-consent-error">
+              <span data-i18n="form.consent"></span>
+            </label>
+            <p class="error" id="f-consent-error"></p>
+          </div>
+          <button class="btn" type="submit" data-i18n="form.submit"></button>
+          <p class="form-status letter__full" role="status" data-form-status></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="chapter" id="contacts" aria-labelledby="contacts-title">
+      <header class="chapter__head">
+        <span class="chapter__num">09</span>
+        <h2 id="contacts-title" data-i18n="contacts.title"></h2>
+      </header>
+      <div class="chapter__body" data-reveal>
+        <dl class="directory">
+          <div><dt data-i18n="contacts.addressLabel"></dt><dd data-i18n="contacts.address"></dd></div>
+          <div>
+            <dt data-i18n="contacts.phonesLabel"></dt>
+            <dd>
+              <a class="tap" data-i18n="contacts.phone1" data-i18n-attr="href:contacts.phone1Href"></a>
+              <a class="tap" data-i18n="contacts.phone2" data-i18n-attr="href:contacts.phone2Href"></a>
+            </dd>
+          </div>
+          <div>
+            <dt data-i18n="contacts.messengersLabel"></dt>
+            <dd>
+              <a class="tap" target="_blank" rel="noopener" data-i18n="contacts.telegram" data-i18n-attr="href:contacts.telegramHref"></a>
+              <a class="tap" data-i18n="contacts.viber" data-i18n-attr="href:contacts.viberHref"></a>
+              <a class="tap" target="_blank" rel="noopener" data-i18n="contacts.whatsapp" data-i18n-attr="href:contacts.whatsappHref"></a>
+            </dd>
+          </div>
+          <div><dt data-i18n="contacts.emailLabel"></dt><dd><a class="tap" data-i18n="contacts.email" data-i18n-attr="href:contacts.emailHref"></a></dd></div>
+          <div><dt data-i18n="contacts.regionLabel"></dt><dd data-i18n="contacts.region"></dd></div>
+        </dl>
+        <figure class="plan">
+          <svg viewBox="0 0 800 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <path class="plan__line" d="M0 60H800 M0 130H800 M0 200H800 M120 0V260 M260 0V260 M420 0V260 M560 0V260 M690 0V260 M0 250L800 10"/>
+            <circle class="plan__ring" cx="420" cy="130" r="26"/>
+            <circle class="plan__dot" cx="420" cy="130" r="8"/>
+          </svg>
+          <figcaption>
+            <span class="sample-note" data-i18n="contacts.mapNote"></span>
+            <a class="tap" target="_blank" rel="noopener" data-i18n="contacts.mapLink" data-i18n-attr="href:contacts.mapHref"></a>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer colophon">
+    <p class="colophon__name" data-i18n="firm.name"></p>
+    <div class="colophon__blog" id="blog">
+      <h2 data-i18n="blog.title"></h2>
+      <p data-i18n="blog.text"></p>
+      <small class="sample-note" data-i18n="ui.sampleNote"></small>
+    </div>
+    <p class="colophon__copy" data-i18n="footer.copyright"></p>
+  </footer>
+
+  <script src="../shared/content.js" defer></script>
+  <script src="../shared/app.js" defer></script>
+</body>
+</html>

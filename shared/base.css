@@ -1,0 +1,161 @@
+/* Reset, змінні-заглушки (дизайни їх перевизначають), спільна механіка. */
+:root {
+  --demo-h: 24px;
+  --header-h: 64px;
+  --bar-h: 72px;
+  --safe-b: env(safe-area-inset-bottom, 0px);
+
+  --font-body: system-ui, sans-serif;
+  --bg: #fff;
+  --text: #111;
+  --focus: #2b5fd9;
+  --error: #a4161a;
+
+  --badge-bg: #111;
+  --badge-text: #fff;
+  --switch-bg: #fff;
+  --switch-text: #111;
+  --switch-border: #111;
+  --bar-bg: #fff;
+  --call-bg: #fff;
+  --call-text: #111;
+  --call-border: #111;
+  --apply-bg: #111;
+  --apply-text: #fff;
+  --ui-radius: 4px;
+  --menu-bg: #fff;
+  --menu-text: #111;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0;
+  padding-top: var(--demo-h);
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+h1, h2, h3, h4, p, ul, ol, dl, dd, figure, blockquote { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+img, svg { display: block; max-width: 100%; }
+img { height: auto; }
+h1, h2, h3 { line-height: 1.15; overflow-wrap: break-word; text-wrap: balance; }
+a { color: inherit; }
+address { font-style: normal; }
+button, input, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+[id] { scroll-margin-top: calc(var(--demo-h) + var(--header-h) + 8px); }
+
+.skip-link {
+  position: fixed; top: -100px; left: 8px; z-index: 100;
+  padding: 12px 16px; background: #fff; color: #000;
+}
+.skip-link:focus { top: 4px; }
+.sample-note { display: inline-block; font-size: 0.75rem; font-weight: 400; line-height: 1.4; font-style: italic; letter-spacing: 0; text-transform: none; }
+
+/* Посилання із зоною натискання 44px */
+.tap { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; min-width: 44px; }
+.icon { display: inline-flex; flex: none; }
+.icon svg { width: 1.25em; height: 1.25em; }
+
+/* ---------- демо-плашка ---------- */
+.demo-badge {
+  position: fixed; inset: 0 0 auto 0; z-index: 70;
+  height: var(--demo-h); display: flex; align-items: center; justify-content: center;
+  background: var(--badge-bg); color: var(--badge-text);
+  font-family: var(--font-body); font-size: 0.75rem; letter-spacing: 0.04em; white-space: nowrap; overflow: hidden;
+}
+
+/* ---------- кнопка «Змінити дизайн» ---------- */
+.design-switch {
+  position: fixed; z-index: 45;
+  right: 12px; bottom: calc(var(--bar-h) + var(--safe-b) + 10px);
+  display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px;
+  background: var(--switch-bg); color: var(--switch-text);
+  border: 1px solid var(--switch-border); border-radius: var(--ui-radius);
+  font-size: 0.8125rem; font-weight: 600; text-decoration: none;
+  box-shadow: 0 6px 20px rgb(0 0 0 / 0.18);
+}
+.design-switch svg { width: 18px; height: 18px; }
+
+/* ---------- нижня панель (телефони) ---------- */
+.mobile-bar {
+  position: fixed; inset: auto 0 0 0; z-index: 50;
+  display: grid; grid-template-columns: 1fr 1.25fr; gap: 8px;
+  padding: 8px 10px calc(8px + var(--safe-b));
+  background: var(--bar-bg); box-shadow: 0 -1px 0 rgb(128 128 128 / 0.35);
+}
+.mobile-bar a {
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 56px; padding: 0 8px; text-align: center; line-height: 1.2;
+  border-radius: var(--ui-radius); font-weight: 700; font-size: 0.9375rem; text-decoration: none;
+}
+.mobile-bar svg { width: 20px; height: 20px; flex: none; }
+.mobile-bar__call { background: var(--call-bg); color: var(--call-text); border: 1px solid var(--call-border); }
+.mobile-bar__apply { background: var(--apply-bg); color: var(--apply-text); }
+.site-footer { padding-bottom: calc(var(--bar-h) + var(--safe-b) + 72px); }
+
+/* ---------- мова та бургер ---------- */
+.lang { display: inline-flex; align-items: center; }
+.lang button {
+  min-width: 44px; min-height: 44px; padding: 0 4px;
+  background: transparent; border: 0; border-bottom: 2px solid transparent;
+  font-size: 0.8125rem; font-weight: 700;
+}
+.lang button[aria-pressed="true"] { border-bottom-color: currentColor; }
+.burger {
+  display: inline-grid; place-content: center; gap: 5px; flex: none;
+  width: 44px; height: 44px; padding: 0; background: transparent; border: 0;
+}
+.burger span { display: block; width: 24px; height: 2px; background: currentColor; transition: transform 200ms, opacity 200ms; }
+.menu-open .burger span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.menu-open .burger span:nth-child(2) { opacity: 0; }
+.menu-open .burger span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+/* ---------- форма ---------- */
+.field { display: grid; gap: 6px; }
+.field label { font-size: 0.875rem; font-weight: 600; }
+.field input, .field textarea { width: 100%; min-height: 48px; font-size: 1rem; }
+.field textarea { min-height: 120px; resize: vertical; }
+.consent { display: flex; gap: 10px; align-items: flex-start; min-height: 44px; padding-block: 10px; cursor: pointer; font-size: 0.9375rem; }
+.consent input { width: 22px; height: 22px; flex: none; margin: 1px 0 0; accent-color: var(--focus); }
+.error { color: var(--error); font-size: 0.875rem; font-weight: 600; }
+.error:empty { display: none; }
+.form-status:not(:empty) { padding: 14px 16px; border: 2px solid currentColor; font-weight: 700; }
+
+/* ---------- мобільне меню ---------- */
+@media (max-width: 1023.98px) {
+  [data-menu] {
+    display: none;
+    position: fixed; inset: calc(var(--demo-h) + var(--header-h)) 0 0 0; z-index: 60;
+    overflow-y: auto; overscroll-behavior: contain;
+    padding: 16px 20px calc(32px + var(--safe-b));
+    background: var(--menu-bg); color: var(--menu-text);
+  }
+  .menu-open { overflow: hidden; }
+  .menu-open .mobile-bar, .menu-open .design-switch { display: none; }
+  .menu-open [data-menu] { display: flex; flex-direction: column; align-items: stretch; gap: 20px; }
+}
+@media (min-width: 768px) {
+  :root { --bar-h: 0px; }
+  .mobile-bar { display: none; }
+  .design-switch { right: 20px; bottom: 20px; }
+}
+@media (min-width: 1024px) {
+  [data-burger] { display: none; }
+}
+
+/* ---------- поява при прокрутці ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+  .reveal-on [data-reveal] { opacity: 0; transform: translateY(18px); transition: opacity 500ms ease, transform 500ms ease; }
+  .reveal-on [data-reveal].is-visible { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

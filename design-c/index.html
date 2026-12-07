@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Соломонюк та Партнери</title>
+  <link rel="icon" href="../assets/logo.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap&subset=cyrillic,latin">
+  <link rel="stylesheet" href="../shared/base.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="c" id="top">
+  <a class="skip-link" href="#main" data-i18n="ui.skip"></a>
+
+  <header class="top">
+    <div class="pill">
+      <a class="brand" href="#top">
+        <span class="brand__dot"><img src="../assets/logo.webp" width="395" height="542" data-i18n-attr="alt:firm.logoAlt" alt=""></span>
+        <span class="brand__name" data-i18n="firm.name"></span>
+      </a>
+      <div class="lang" role="group" data-i18n-attr="aria-label:ui.langLabel">
+        <button type="button" data-lang="uk">УКР</button>
+        <button type="button" data-lang="ru">РУ</button>
+      </div>
+      <button class="burger" type="button" data-burger aria-expanded="false" aria-controls="menu" data-i18n-attr="aria-label:ui.menu"><span></span><span></span><span></span></button>
+      <div class="menu" id="menu" data-menu>
+        <nav class="menu__nav" data-i18n-attr="aria-label:ui.mainNav">
+          <ul>
+            <li><a href="#practices" data-i18n="nav.practices"></a></li>
+            <li><a href="#advantages" data-i18n="nav.advantages"></a></li>
+            <li><a href="#team" data-i18n="nav.team"></a></li>
+            <li><a href="#about" data-i18n="nav.about"></a></li>
+            <li><a href="#blog" data-i18n="nav.blog"></a></li>
+            <li><a href="#contacts" data-i18n="nav.contacts"></a></li>
+          </ul>
+        </nav>
+        <div class="menu__phones">
+          <a class="tap" data-i18n="contacts.phone1" data-i18n-attr="href:contacts.phone1Href"></a>
+          <a class="tap" data-i18n="contacts.phone2" data-i18n-attr="href:contacts.phone2Href"></a>
+        </div>
+        <div class="menu__buttons">
+          <a class="btn btn--soft" data-i18n-attr="href:contacts.phone1Href"><span class="icon" data-icon="phone"></span><span data-i18n="ui.call"></span></a>
+          <a class="btn" href="#form" data-i18n="ui.orderCall"></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="shell">
+    <section class="bento" aria-labelledby="hero-title">
+      <div class="tile bento__main">
+        <p class="chip" data-i18n="firm.kind"></p>
+        <h1 id="hero-title">
+          <span data-i18n="hero.titleStart"></span>
+          <em data-i18n="hero.titleAccent"></em>
+          <span data-i18n="hero.titleEnd"></span>
+        </h1>
+        <p class="muted" data-i18n="hero.subtitle"></p>
+        <div class="actions">
+          <a class="btn" href="#form"><span data-i18n="ui.apply"></span><span class="icon" data-icon="arrow"></span></a>
+          <a class="btn btn--soft" data-i18n-attr="href:contacts.phone1Href"><span class="icon" data-icon="phone"></span><span data-i18n="ui.call"></span></a>
+        </div>
+      </div>
+      <div class="tile tile--blue bento__years">
+        <strong data-i18n="bento.yearsValue"></strong>
+        <p data-i18n="bento.yearsLabel"></p>
+      </div>
+      <div class="tile tile--dark bento__online">
+        <h2 data-i18n="bento.onlineTitle"></h2>
+        <p data-i18n="bento.onlineText"></p>
+      </div>
+      <div class="tile bento__contact">
+        <h2 data-i18n="bento.contactTitle"></h2>
+        <a class="tap bento__phone" data-i18n="contacts.phone1" data-i18n-attr="href:contacts.phone1Href"></a>
+        <div class="round-links">
+          <a class="round" target="_blank" rel="noopener" data-i18n-attr="href:contacts.telegramHref;aria-label:contacts.telegram" data-icon="telegram"></a>
+          <a class="round" data-i18n-attr="href:contacts.viberHref;aria-label:contacts.viber" data-icon="viber"></a>
+          <a class="round" target="_blank" rel="noopener" data-i18n-attr="href:contacts.whatsappHref;aria-label:contacts.whatsapp" data-icon="whatsapp"></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="about" aria-labelledby="about-title">
+      <div class="block__head">
+        <h2 id="about-title" data-i18n="about.title"></h2>
+        <p class="muted" data-i18n="about.text"></p>
+      </div>
+      <ul class="numbers" data-list="stats">
+        <template>
+          <li class="tile">
+            <strong data-f="value"></strong>
+            <span data-f="label"></span>
+            <small class="sample-note" data-if="sample" data-i18n="ui.sampleNote"></small>
+          </li>
+        </template>
+      </ul>
+    </section>
+
+    <section class="block" id="practices" aria-labelledby="practices-title" data-reveal>
+      <div class="block__head block__head--row">
+        <div>
+          <h2 id="practices-title" data-i18n="practices.title"></h2>
+          <p class="muted" data-i18n="practices.lead"></p>
+        </div>
+        <div class="segment" role="tablist" aria-labelledby="practices-title">
+          <button type="button" role="tab" id="tab-ind" aria-controls="panel-ind" aria-selected="true" data-i18n="practices.individualsTab"></button>
+          <button type="button" role="tab" id="tab-biz" aria-controls="panel-biz" aria-selected="false" tabindex="-1" data-i18n="practices.businessTab"></button>
+        </div>
+      </div>
+      <div role="tabpanel" id="panel-ind" aria-labelledby="tab-ind">
+        <ul class="tiles" data-list="practices.individuals">
+          <template>
+            <li class="tile">
+              <span class="tile__icon" data-icon-f="icon"></span>
+              <h3 data-f="title"></h3>
+              <p class="muted" data-f="text"></p>
+              <ul class="chips" data-sublist="tags" data-if="tags"><template><li data-f="."></li></template></ul>
+            </li>
+          </template>
+        </ul>
+      </div>
+      <div role="tabpanel" id="panel-biz" aria-labelledby="tab-biz" hidden>
+        <p class="sample-note panel-note" data-i18n="practices.businessNote"></p>
+        <ul class="tiles" data-list="practices.business">
+          <template>
+            <li class="tile">
+              <span class="tile__icon" data-icon-f="icon"></span>
+              <h3 data-f="title"></h3>
+              <p class="muted" data-f="text"></p>
+              <ul class="chips" data-sublist="tags" data-if="tags"><template><li data-f="."></li></template></ul>
+            </li>
+          </template>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" id="advantages" aria-labelledby="adv-title" data-reveal>
+      <div class="block__head"><h2 id="adv-title" data-i18n="advantages.title"></h2></div>
+      <ul class="mosaic" data-list="advantages.items">
+        <template><li class="tile"><span class="mosaic__num" data-num="plain"></span><p data-f="."></p></li></template>
+      </ul>
+    </section>
+
+    <section class="block tile tile--dark steps" id="process" aria-labelledby="proc-title" data-reveal>
+      <h2 id="proc-title" data-i18n="process.title"></h2>
+      <ol class="steps__list" data-list="process.steps">
+        <template><li><span class="steps__num" data-num="plain"></span><h3 data-f="title"></h3><p data-f="text"></p></li></template>
+      </ol>
+    </section>
+
+    <section class="block" id="team" aria-labelledby="team-title" data-reveal>
+      <div class="block__head block__head--row">
+        <h2 id="team-title" data-i18n="team.title"></h2>
+        <div class="arrows">
+          <button class="round" type="button" data-scroll="prev" aria-controls="team-track" data-i18n-attr="aria-label:ui.prev" data-icon="left"></button>
+          <button class="round" type="button" data-scroll="next" aria-controls="team-track" data-i18n-attr="aria-label:ui.next" data-icon="arrow"></button>
+        </div>
+      </div>
+      <ul class="track track--team" id="team-track" tabindex="0" data-list="team.members" data-i18n-attr="aria-label:team.title">
+        <template>
+          <li class="tile member">
+            <img width="640" height="640" loading="lazy" data-f-attr="src:photo;alt:name">
+            <h3 data-f="name"></h3>
+            <p class="member__role" data-f="role"></p>
+            <p class="member__info" data-if="areas"><b data-i18n="team.areasLabel"></b><span data-f="areas"></span></p>
+            <p class="member__info"><b data-i18n="team.educationLabel"></b><span data-f="education"></span></p>
+            <a class="btn btn--soft member__mail" data-f="email" data-f-attr="href:emailHref"></a>
+          </li>
+        </template>
+      </ul>
+    </section>
+
+    <section class="block" id="reviews" aria-labelledby="rev-title" data-reveal>
+      <div class="block__head">
+        <h2 id="rev-title" data-i18n="reviews.title"></h2>
+        <p class="sample-note muted" data-i18n="reviews.note"></p>
+      </div>
+      <ul class="track track--reviews" id="reviews-track" tabindex="0" data-list="reviews.items" data-i18n-attr="aria-label:reviews.title">
+        <template><li class="tile bubble"><figure><blockquote data-f="text"></blockquote><figcaption data-f="author"></figcaption></figure></li></template>
+      </ul>
+    </section>
+
+    <section class="block faq" id="faq" aria-labelledby="faq-title" data-reveal>
+      <div class="tile tile--blue faq__side">
+        <h2 id="faq-title" data-i18n="faq.title"></h2>
+        <a class="btn btn--white" href="#form" data-i18n="ui.leaveRequest"></a>
+      </div>
+      <div class="faq__list" data-list="faq.items">
+        <template><details class="tile"><summary data-f="q"></summary><p class="muted" data-f="a"></p></details></template>
+      </div>
+    </section>
+
+    <section class="block tile tile--blue apply" id="form" aria-labelledby="form-title" data-reveal>
+      <h2 id="form-title" data-i18n="form.title"></h2>
+      <form class="apply__form" data-form novalidate>
+        <div class="field">
+          <label for="f-name" data-i18n="form.name"></label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-error">
+          <p class="error" id="f-name-error"></p>
+        </div>
+        <div class="field">
+          <label for="f-phone" data-i18n="form.phone"></label>
+          <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="f-phone-error" data-i18n-attr="placeholder:form.phonePlaceholder">
+          <p class="error" id="f-phone-error"></p>
+        </div>
+        <div class="field">
+          <label for="f-message" data-i18n="form.message"></label>
+          <textarea id="f-message" name="message"></textarea>
+        </div>
+        <div>
+          <label class="consent" for="f-consent">
+            <input id="f-consent" name="consent" type="checkbox" required aria-describedby="f-consent-error">
+            <span data-i18n="form.consent"></span>
+          </label>
+          <p class="error" id="f-consent-error"></p>
+        </div>
+        <button class="btn btn--dark" type="submit" data-i18n="form.submit"></button>
+        <p class="form-status" role="status" data-form-status></p>
+      </form>
+    </section>
+
+    <section class="block contact-grid" id="contacts" aria-labelledby="contacts-title" data-reveal>
+      <h2 id="contacts-title" data-i18n="contacts.title"></h2>
+      <div class="tile contact-grid__address">
+        <span class="tile__icon" data-icon="pin"></span>
+        <h3 data-i18n="contacts.addressLabel"></h3>
+        <p data-i18n="contacts.address"></p>
+        <h3 data-i18n="contacts.regionLabel"></h3>
+        <p class="muted" data-i18n="contacts.region"></p>
+      </div>
+      <div class="tile">
+        <span class="tile__icon" data-icon="phone"></span>
+        <h3 data-i18n="contacts.phonesLabel"></h3>
+        <a class="tap" data-i18n="contacts.phone1" data-i18n-attr="href:contacts.phone1Href"></a>
+        <a class="tap" data-i18n="contacts.phone2" data-i18n-attr="href:contacts.phone2Href"></a>
+        <h3 data-i18n="contacts.emailLabel"></h3>
+        <a class="tap" data-i18n="contacts.email" data-i18n-attr="href:contacts.emailHref"></a>
+      </div>
+      <div class="tile tile--dark">
+        <span class="tile__icon" data-icon="send"></span>
+        <h3 data-i18n="contacts.messengersLabel"></h3>
+        <a class="btn btn--white" target="_blank" rel="noopener" data-i18n-attr="href:contacts.telegramHref"><span class="icon" data-icon="telegram"></span><span data-i18n="contacts.telegram"></span></a>
+        <a class="btn btn--white" data-i18n-attr="href:contacts.viberHref"><span class="icon" data-icon="viber"></span><span data-i18n="contacts.viber"></span></a>
+        <a class="btn btn--white" target="_blank" rel="noopener" data-i18n-attr="href:contacts.whatsappHref"><span class="icon" data-icon="whatsapp"></span><span data-i18n="contacts.whatsapp"></span></a>
+      </div>
+      <figure class="tile contact-grid__map">
+        <svg viewBox="0 0 800 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <path class="map__block" d="M20 20h150v70H20z M200 20h190v70H200z M440 20h130v70H440z M600 20h180v70H600z M20 130h210v70H20z M260 130h130v70H260z M440 130h200v70H440z M670 130h110v70H670z"/>
+          <circle class="map__halo" cx="415" cy="110" r="42"/>
+          <circle class="map__dot" cx="415" cy="110" r="14"/>
+        </svg>
+        <figcaption>
+          <span class="sample-note muted" data-i18n="contacts.mapNote"></span>
+          <a class="btn btn--soft" target="_blank" rel="noopener" data-i18n="contacts.mapLink" data-i18n-attr="href:contacts.mapHref"></a>
+        </figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer class="site-footer shell">
+    <div class="tile tile--dark foot">
+      <div id="blog">
+        <h2 data-i18n="blog.title"></h2>
+        <p data-i18n="blog.text"></p>
+        <small class="sample-note" data-i18n="ui.sampleNote"></small>
+      </div>
+      <p data-i18n="footer.copyright"></p>
+    </div>
+  </footer>
+
+  <script src="../shared/content.js" defer></script>
+  <script src="../shared/app.js" defer></script>
+</body>
+</html>

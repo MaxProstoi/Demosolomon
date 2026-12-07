@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Соломонюк та Партнери</title>
+  <link rel="icon" href="../assets/logo.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@700;800&display=swap&subset=cyrillic,latin">
+  <link rel="stylesheet" href="../shared/base.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="a" id="top">
+  <a class="skip-link" href="#main" data-i18n="ui.skip"></a>
+
+  <header class="hdr">
+    <a class="brand" href="#top">
+      <img src="../assets/logo.webp" width="395" height="542" data-i18n-attr="alt:firm.logoAlt" alt="">
+      <span data-i18n="firm.name"></span>
+    </a>
+    <div class="lang" role="group" data-i18n-attr="aria-label:ui.langLabel">
+      <button type="button" data-lang="uk">УКР</button>
+      <button type="button" data-lang="ru">РУ</button>
+    </div>
+    <button class="burger" type="button" data-burger aria-expanded="false" aria-controls="menu" data-i18n-attr="aria-label:ui.menu"><span></span><span></span><span></span></button>
+    <div class="menu" id="menu" data-menu>
+      <nav class="menu__nav" data-i18n-attr="aria-label:ui.mainNav">
+        <ul>
+          <li><a href="#practices" data-i18n="nav.practices"></a></li>
+          <li><a href="#advantages" data-i18n="nav.advantages"></a></li>
+          <li><a href="#team" data-i18n="nav.team"></a></li>
+          <li><a href="#about" data-i18n="nav.about"></a></li>
+          <li><a href="#blog" data-i18n="nav.blog"></a></li>
+          <li><a href="#contacts" data-i18n="nav.contacts"></a></li>
+        </ul>
+      </nav>
+      <div class="menu__actions">
+        <a class="tap menu__phone" data-i18n="contacts.phone1" data-i18n-attr="href:contacts.phone1Href"></a>
+        <a class="tap menu__phone" data-i18n="contacts.phone2" data-i18n-attr="href:contacts.phone2Href"></a>
+        <a class="btn btn--line" data-i18n-attr="href:contacts.phone1Href"><span class="icon" data-icon="phone"></span><span data-i18n="ui.call"></span></a>
+        <a class="btn btn--accent" href="#form" data-i18n="ui.orderCall"></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <p class="eyebrow" data-i18n="firm.kind"></p>
+        <h1 id="hero-title">
+          <span data-i18n="hero.titleStart"></span>
+          <em data-i18n="hero.titleAccent"></em>
+          <span data-i18n="hero.titleEnd"></span>
+        </h1>
+        <p class="hero__sub" data-i18n="hero.subtitle"></p>
+        <div class="actions">
+          <a class="btn btn--accent" href="#form" data-i18n="ui.apply"></a>
+          <a class="btn btn--line" data-i18n-attr="href:contacts.phone1Href"><span class="icon" data-icon="phone"></span><span data-i18n="ui.call"></span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <ul class="stats__grid" data-list="stats">
+          <template>
+            <li>
+              <strong data-f="value"></strong>
+              <span data-f="label"></span>
+              <small class="sample-note" data-if="sample" data-i18n="ui.sampleNote"></small>
+            </li>
+          </template>
+        </ul>
+        <div class="stats__about">
+          <h2 id="about-title" data-i18n="about.title"></h2>
+          <p data-i18n="about.text"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band--dark practices" id="practices" aria-labelledby="practices-title">
+      <div class="wrap" data-reveal>
+        <h2 class="title" id="practices-title" data-i18n="practices.title"></h2>
+        <p class="lead" data-i18n="practices.lead"></p>
+        <div class="tabs" role="tablist" aria-labelledby="practices-title">
+          <button type="button" role="tab" id="tab-ind" aria-controls="panel-ind" aria-selected="true" data-i18n="practices.individualsTab"></button>
+          <button type="button" role="tab" id="tab-biz" aria-controls="panel-biz" aria-selected="false" tabindex="-1" data-i18n="practices.businessTab"></button>
+        </div>
+        <div role="tabpanel" id="panel-ind" aria-labelledby="tab-ind">
+          <ul class="cards" data-list="practices.individuals">
+            <template>
+              <li class="card">
+                <span class="card__num" data-num="pad"></span>
+                <h3 data-f="title"></h3>
+                <p data-f="text"></p>
+                <ul class="tags" data-sublist="tags" data-if="tags"><template><li data-f="."></li></template></ul>
+              </li>
+            </template>
+          </ul>
+        </div>
+        <div role="tabpanel" id="panel-biz" aria-labelledby="tab-biz" hidden>
+          <p class="sample-note panel-note" data-i18n="practices.businessNote"></p>
+          <ul class="cards" data-list="practices.business">
+            <template>
+              <li class="card">
+                <span class="card__num" data-num="pad"></span>
+                <h3 data-f="title"></h3>
+                <p data-f="text"></p>
+                <ul class="tags" data-sublist="tags" data-if="tags"><template><li data-f="."></li></template></ul>
+              </li>
+            </template>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band--light advantages" id="advantages" aria-labelledby="adv-title">
+      <div class="wrap" data-reveal>
+        <h2 class="title" id="adv-title" data-i18n="advantages.title"></h2>
+        <ul class="adv" data-list="advantages.items">
+          <template><li><span data-num="pad"></span><p data-f="."></p></li></template>
+        </ul>
+      </div>
+    </section>
+
+    <section class="band band--dark process" id="process" aria-labelledby="proc-title">
+      <div class="wrap" data-reveal>
+        <h2 class="title" id="proc-title" data-i18n="process.title"></h2>
+        <ol class="timeline" data-list="process.steps">
+          <template><li><span class="diamond"><b data-num="plain"></b></span><h3 data-f="title"></h3><p data-f="text"></p></li></template>
+        </ol>
+      </div>
+    </section>
+
+    <section class="band band--light team" id="team" aria-labelledby="team-title">
+      <div class="wrap" data-reveal>
+        <h2 class="title" id="team-title" data-i18n="team.title"></h2>
+        <ul class="people" data-list="team.members">
+          <template>
+            <li class="person">
+              <img width="600" height="720" loading="lazy" data-f-attr="src:photo;alt:name">
+              <div class="person__body">
+                <h3 data-f="name"></h3>
+                <p class="person__role" data-f="role"></p>
+                <dl>
+                  <div data-if="areas"><dt data-i18n="team.areasLabel"></dt><dd data-f="areas"></dd></div>
+                  <div><dt data-i18n="team.educationLabel"></dt><dd data-f="education"></dd></div>
+                </dl>
+                <a class="tap person__mail" data-f="email" data-f-attr="href:emailHref"></a>
+              </div>
+            </li>
+          </template>
+        </ul>
+      </div>
+    </section>
+
+    <section class="band band--dark reviews" id="reviews" aria-labelledby="rev-title">
+      <div class="wrap" data-reveal>
+        <h2 class="title" id="rev-title" data-i18n="reviews.title"></h2>
+        <p class="sample-note" data-i18n="reviews.note"></p>
+        <ul class="quotes" data-list="reviews.items">
+          <template><li><figure><blockquote data-f="text"></blockquote><figcaption data-f="author"></figcaption></figure></li></template>
+        </ul>
+      </div>
+    </section>
+
+    <section class="band band--light faq" id="faq" aria-labelledby="faq-title">
+      <div class="wrap wrap--narrow" data-reveal>
+        <h2 class="title" id="faq-title" data-i18n="faq.title"></h2>
+        <div class="accordion" data-list="faq.items">
+          <template><details><summary data-f="q"></summary><p data-f="a"></p></details></template>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band--dark request" id="form" aria-labelledby="form-title">
+      <div class="wrap request__grid" data-reveal>
+        <div>
+          <h2 class="title" id="form-title" data-i18n="form.title"></h2>
+          <a class="tap request__phone" data-i18n="contacts.phone1" data-i18n-attr="href:contacts.phone1Href"></a><br>
+          <a class="tap request__phone" data-i18n="contacts.phone2" data-i18n-attr="href:contacts.phone2Href"></a>
+        </div>
+        <form class="form" data-form novalidate>
+          <div class="field">
+            <label for="f-name" data-i18n="form.name"></label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-error">
+            <p class="error" id="f-name-error"></p>
+          </div>
+          <div class="field">
+            <label for="f-phone" data-i18n="form.phone"></label>
+            <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="f-phone-error" data-i18n-attr="placeholder:form.phonePlaceholder">
+            <p class="error" id="f-phone-error"></p>
+          </div>
+          <div class="field">
+            <label for="f-message" data-i18n="form.message"></label>
+            <textarea id="f-message" name="message"></textarea>
+          </div>
+          <div>
+            <label class="consent" for="f-consent">
+              <input id="f-consent" name="consent" type="checkbox" required aria-describedby="f-consent-error">
+              <span data-i18n="form.consent"></span>
+            </label>
+            <p class="error" id="f-consent-error"></p>
+          </div>
+          <button class="btn btn--accent" type="submit" data-i18n="form.submit"></button>
+          <p class="form-status" role="status" data-form-status></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="band band--light contacts" id="contacts" aria-labelledby="contacts-title">
+      <div class="wrap contacts__grid" data-reveal>
+        <div>
+          <h2 class="title" id="contacts-title" data-i18n="contacts.title"></h2>
+          <dl class="contacts__list">
+            <div><dt data-i18n="contacts.addressLabel"></dt><dd data-i18n="contacts.address"></dd></div>
+            <div>
+              <dt data-i18n="contacts.phonesLabel"></dt>
+              <dd><a class="tap" data-i18n="contacts.phone1" data-i18n-attr="href:contacts.phone1Href"></a></dd>
+              <dd><a class="tap" data-i18n="contacts.phone2" data-i18n-attr="href:contacts.phone2Href"></a></dd>
+            </div>
+            <div>
+              <dt data-i18n="contacts.messengersLabel"></dt>
+              <dd class="messengers">
+                <a class="btn btn--line" target="_blank" rel="noopener" data-i18n-attr="href:contacts.telegramHref"><span class="icon" data-icon="telegram"></span><span data-i18n="contacts.telegram"></span></a>
+                <a class="btn btn--line" data-i18n-attr="href:contacts.viberHref"><span class="icon" data-icon="viber"></span><span data-i18n="contacts.viber"></span></a>
+                <a class="btn btn--line" target="_blank" rel="noopener" data-i18n-attr="href:contacts.whatsappHref"><span class="icon" data-icon="whatsapp"></span><span data-i18n="contacts.whatsapp"></span></a>
+              </dd>
+            </div>
+            <div><dt data-i18n="contacts.emailLabel"></dt><dd><a class="tap" data-i18n="contacts.email" data-i18n-attr="href:contacts.emailHref"></a></dd></div>
+            <div><dt data-i18n="contacts.regionLabel"></dt><dd data-i18n="contacts.region"></dd></div>
+          </dl>
+        </div>
+        <figure class="map">
+          <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <path class="map__road" d="M-10 80 L410 120 M-10 220 L410 190 M90 -10 L130 310 M280 -10 L250 310 M-10 10 L410 290"/>
+            <path class="map__pin" d="M200 120 l16 28 -16 28 -16 -28z"/>
+          </svg>
+          <figcaption>
+            <span data-i18n="contacts.address"></span>
+            <small class="sample-note" data-i18n="contacts.mapNote"></small>
+            <a class="tap" target="_blank" rel="noopener" data-i18n="contacts.mapLink" data-i18n-attr="href:contacts.mapHref"></a>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="blog" id="blog">
+        <h2 data-i18n="blog.title"></h2>
+        <p data-i18n="blog.text"></p>
+        <small class="sample-note" data-i18n="ui.sampleNote"></small>
+      </div>
+      <p data-i18n="footer.copyright"></p>
+    </div>
+  </footer>
+
+  <script src="../shared/content.js" defer></script>
+  <script src="../shared/app.js" defer></script>
+</body>
+</html>
